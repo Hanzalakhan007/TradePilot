@@ -1,0 +1,4 @@
+Proprietary Pine Script strategy removed from the public repository.
+
+This placeholder is intentionally kept so the project structure remains clear
+without disclosing private trading logic.
