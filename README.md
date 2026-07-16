@@ -4,7 +4,7 @@ TradePilot is a full-stack trading automation platform built around a multi-serv
 
 Live site: https://tradepilotofficial.xyz/
 
-> Note: This public repository is prepared for portfolio review. Proprietary bot strategy and backtesting logic has been replaced with public-safe placeholders, while the application structure, service architecture, integrations, UI, and supporting workflows remain available for review.
+> Note: This public repository is prepared for review purposes only. Proprietary bot strategy and backtesting logic has been replaced with public-safe placeholders, while the application structure, service architecture, integrations, UI, and supporting workflows remain available for review.
 
 ## Overview
 
